@@ -1,0 +1,1016 @@
+[
+  {
+    "bucket": "airflow-bucket-for-dags-databee",
+    "region": "eu-north-1",
+    "public_access_block": {
+      "BlockPublicAcls": true,
+      "IgnorePublicAcls": true,
+      "BlockPublicPolicy": true,
+      "RestrictPublicBuckets": true
+    },
+    "bucket_policy_analysis": {
+      "Statement": []
+    },
+    "ownership_controls": {
+      "ObjectOwnership": "BucketOwnerEnforced"
+    },
+    "access_points": {
+      "AccessPointList": []
+    },
+    "bucket_acl": {
+      "Owner": {
+        "ID": "5bd01024aacfe664f2029e49f52ed2e0a0b05db61a7c1ebcd2871fd617d52f4e"
+      },
+      "Grants": [
+        {
+          "Grantee": {
+            "Type": "CanonicalUser",
+            "ID": "5bd01024aacfe664f2029e49f52ed2e0a0b05db61a7c1ebcd2871fd617d52f4e"
+          },
+          "Permission": "FULL_CONTROL"
+        }
+      ]
+    },
+    "encryption": {
+      "SSEAlgorithm": "AES256",
+      "KMSMasterKeyID": null,
+      "BucketKeyEnabled": true
+    },
+    "versioning": {
+      "Status": "Enabled",
+      "MFADelete": null
+    },
+    "replication": {
+      "Rules": []
+    },
+    "aws_backup": {},
+    "access_logging": {},
+    "lifecycle": {
+      "Rules": []
+    }
+  },
+  {
+    "bucket": "amzn-s3-666524608882-us-east-1-an",
+    "region": "us-east-1",
+    "public_access_block": {
+      "BlockPublicAcls": false,
+      "IgnorePublicAcls": false,
+      "BlockPublicPolicy": false,
+      "RestrictPublicBuckets": false
+    },
+    "bucket_policy_analysis": {
+      "Statement": [
+        {
+          "Effect": "Allow",
+          "Principal": "*",
+          "Action": "s3:GetObject"
+        }
+      ]
+    },
+    "ownership_controls": {
+      "ObjectOwnership": "BucketOwnerEnforced"
+    },
+    "access_points": {
+      "AccessPointList": [
+        {
+          "Name": "gtitest",
+          "NetworkOrigin": "Internet"
+        }
+      ]
+    },
+    "bucket_acl": {
+      "Owner": {
+        "ID": "5bd01024aacfe664f2029e49f52ed2e0a0b05db61a7c1ebcd2871fd617d52f4e"
+      },
+      "Grants": [
+        {
+          "Grantee": {
+            "Type": "CanonicalUser",
+            "ID": "5bd01024aacfe664f2029e49f52ed2e0a0b05db61a7c1ebcd2871fd617d52f4e"
+          },
+          "Permission": "FULL_CONTROL"
+        }
+      ]
+    },
+    "encryption": {
+      "SSEAlgorithm": "AES256",
+      "KMSMasterKeyID": null,
+      "BucketKeyEnabled": true
+    },
+    "versioning": {
+      "Status": "Enabled",
+      "MFADelete": null
+    },
+    "replication": {
+      "Rules": []
+    },
+    "aws_backup": {},
+    "access_logging": {},
+    "lifecycle": {
+      "Rules": []
+    }
+  },
+  {
+    "bucket": "blueflag-testing",
+    "region": "us-east-1",
+    "public_access_block": {
+      "BlockPublicAcls": true,
+      "IgnorePublicAcls": true,
+      "BlockPublicPolicy": true,
+      "RestrictPublicBuckets": true
+    },
+    "bucket_policy_analysis": {
+      "Statement": []
+    },
+    "ownership_controls": {
+      "ObjectOwnership": "BucketOwnerEnforced"
+    },
+    "access_points": {
+      "AccessPointList": []
+    },
+    "bucket_acl": {
+      "Owner": {
+        "ID": "5bd01024aacfe664f2029e49f52ed2e0a0b05db61a7c1ebcd2871fd617d52f4e"
+      },
+      "Grants": [
+        {
+          "Grantee": {
+            "Type": "CanonicalUser",
+            "ID": "5bd01024aacfe664f2029e49f52ed2e0a0b05db61a7c1ebcd2871fd617d52f4e"
+          },
+          "Permission": "FULL_CONTROL"
+        }
+      ]
+    },
+    "encryption": {
+      "SSEAlgorithm": "AES256",
+      "KMSMasterKeyID": null,
+      "BucketKeyEnabled": true
+    },
+    "versioning": {
+      "Status": null,
+      "MFADelete": null
+    },
+    "replication": {
+      "Rules": []
+    },
+    "aws_backup": {},
+    "access_logging": {},
+    "lifecycle": {
+      "Rules": []
+    }
+  },
+  {
+    "bucket": "elastic-package-beyondtrust-epm-bucket-93582",
+    "region": "us-east-1",
+    "public_access_block": {
+      "BlockPublicAcls": true,
+      "IgnorePublicAcls": true,
+      "BlockPublicPolicy": true,
+      "RestrictPublicBuckets": true
+    },
+    "bucket_policy_analysis": {
+      "Statement": []
+    },
+    "ownership_controls": {
+      "ObjectOwnership": "BucketOwnerEnforced"
+    },
+    "access_points": {
+      "AccessPointList": []
+    },
+    "bucket_acl": {
+      "Owner": {
+        "ID": "5bd01024aacfe664f2029e49f52ed2e0a0b05db61a7c1ebcd2871fd617d52f4e"
+      },
+      "Grants": [
+        {
+          "Grantee": {
+            "Type": "CanonicalUser",
+            "ID": "5bd01024aacfe664f2029e49f52ed2e0a0b05db61a7c1ebcd2871fd617d52f4e"
+          },
+          "Permission": "FULL_CONTROL"
+        }
+      ]
+    },
+    "encryption": {
+      "SSEAlgorithm": "AES256",
+      "KMSMasterKeyID": null,
+      "BucketKeyEnabled": false
+    },
+    "versioning": {
+      "Status": null,
+      "MFADelete": null
+    },
+    "replication": {
+      "Rules": []
+    },
+    "aws_backup": {},
+    "access_logging": {},
+    "lifecycle": {
+      "Rules": []
+    }
+  },
+  {
+    "bucket": "fensis-63782",
+    "region": "us-east-1",
+    "public_access_block": {
+      "BlockPublicAcls": true,
+      "IgnorePublicAcls": true,
+      "BlockPublicPolicy": true,
+      "RestrictPublicBuckets": true
+    },
+    "bucket_policy_analysis": {
+      "Statement": [
+        {
+          "Effect": "Allow",
+          "Principal": {
+            "Service": "cloudtrail.amazonaws.com"
+          },
+          "Action": "s3:GetBucketAcl",
+          "Condition": {
+            "StringEquals": {
+              "AWS:SourceArn": "arn:aws:cloudtrail:us-east-1:666524608882:trail/Fens_IS-63782"
+            }
+          }
+        },
+        {
+          "Effect": "Allow",
+          "Principal": {
+            "Service": "cloudtrail.amazonaws.com"
+          },
+          "Action": "s3:PutObject",
+          "Condition": {
+            "StringEquals": {
+              "s3:x-amz-acl": "bucket-owner-full-control",
+              "AWS:SourceArn": "arn:aws:cloudtrail:us-east-1:666524608882:trail/Fens_IS-63782"
+            }
+          }
+        }
+      ]
+    },
+    "ownership_controls": {
+      "ObjectOwnership": "BucketOwnerEnforced"
+    },
+    "access_points": {
+      "AccessPointList": []
+    },
+    "bucket_acl": {
+      "Owner": {
+        "ID": "5bd01024aacfe664f2029e49f52ed2e0a0b05db61a7c1ebcd2871fd617d52f4e"
+      },
+      "Grants": [
+        {
+          "Grantee": {
+            "Type": "CanonicalUser",
+            "ID": "5bd01024aacfe664f2029e49f52ed2e0a0b05db61a7c1ebcd2871fd617d52f4e"
+          },
+          "Permission": "FULL_CONTROL"
+        }
+      ]
+    },
+    "encryption": {
+      "SSEAlgorithm": "AES256",
+      "KMSMasterKeyID": null,
+      "BucketKeyEnabled": false
+    },
+    "versioning": {
+      "Status": null,
+      "MFADelete": null
+    },
+    "replication": {
+      "Rules": []
+    },
+    "aws_backup": {},
+    "access_logging": {},
+    "lifecycle": {
+      "Rules": []
+    }
+  },
+  {
+    "bucket": "is-65895",
+    "region": "ap-south-1",
+    "public_access_block": {
+      "BlockPublicAcls": false,
+      "IgnorePublicAcls": false,
+      "BlockPublicPolicy": false,
+      "RestrictPublicBuckets": false
+    },
+    "bucket_policy_analysis": {
+      "Statement": []
+    },
+    "ownership_controls": {
+      "ObjectOwnership": "BucketOwnerEnforced"
+    },
+    "access_points": {
+      "AccessPointList": []
+    },
+    "bucket_acl": {
+      "Owner": {
+        "ID": "5bd01024aacfe664f2029e49f52ed2e0a0b05db61a7c1ebcd2871fd617d52f4e"
+      },
+      "Grants": [
+        {
+          "Grantee": {
+            "Type": "CanonicalUser",
+            "ID": "5bd01024aacfe664f2029e49f52ed2e0a0b05db61a7c1ebcd2871fd617d52f4e"
+          },
+          "Permission": "FULL_CONTROL"
+        }
+      ]
+    },
+    "encryption": {
+      "SSEAlgorithm": "AES256",
+      "KMSMasterKeyID": null,
+      "BucketKeyEnabled": true
+    },
+    "versioning": {
+      "Status": null,
+      "MFADelete": null
+    },
+    "replication": {
+      "Rules": []
+    },
+    "aws_backup": {},
+    "access_logging": {},
+    "lifecycle": {
+      "Rules": []
+    }
+  },
+  {
+    "bucket": "is62244",
+    "region": "us-east-1",
+    "public_access_block": {
+      "BlockPublicAcls": true,
+      "IgnorePublicAcls": true,
+      "BlockPublicPolicy": true,
+      "RestrictPublicBuckets": true
+    },
+    "bucket_policy_analysis": {
+      "Statement": []
+    },
+    "ownership_controls": {
+      "ObjectOwnership": "BucketOwnerEnforced"
+    },
+    "access_points": {
+      "AccessPointList": []
+    },
+    "bucket_acl": {
+      "Owner": {
+        "ID": "5bd01024aacfe664f2029e49f52ed2e0a0b05db61a7c1ebcd2871fd617d52f4e"
+      },
+      "Grants": [
+        {
+          "Grantee": {
+            "Type": "CanonicalUser",
+            "ID": "5bd01024aacfe664f2029e49f52ed2e0a0b05db61a7c1ebcd2871fd617d52f4e"
+          },
+          "Permission": "FULL_CONTROL"
+        }
+      ]
+    },
+    "encryption": {
+      "SSEAlgorithm": "AES256",
+      "KMSMasterKeyID": null,
+      "BucketKeyEnabled": true
+    },
+    "versioning": {
+      "Status": null,
+      "MFADelete": null
+    },
+    "replication": {
+      "Rules": []
+    },
+    "aws_backup": {},
+    "access_logging": {},
+    "lifecycle": {
+      "Rules": []
+    }
+  },
+  {
+    "bucket": "is62970",
+    "region": "us-east-1",
+    "public_access_block": {
+      "BlockPublicAcls": true,
+      "IgnorePublicAcls": true,
+      "BlockPublicPolicy": true,
+      "RestrictPublicBuckets": true
+    },
+    "bucket_policy_analysis": {
+      "Statement": []
+    },
+    "ownership_controls": {
+      "ObjectOwnership": "BucketOwnerEnforced"
+    },
+    "access_points": {
+      "AccessPointList": []
+    },
+    "bucket_acl": {
+      "Owner": {
+        "ID": "5bd01024aacfe664f2029e49f52ed2e0a0b05db61a7c1ebcd2871fd617d52f4e"
+      },
+      "Grants": [
+        {
+          "Grantee": {
+            "Type": "CanonicalUser",
+            "ID": "5bd01024aacfe664f2029e49f52ed2e0a0b05db61a7c1ebcd2871fd617d52f4e"
+          },
+          "Permission": "FULL_CONTROL"
+        }
+      ]
+    },
+    "encryption": {
+      "SSEAlgorithm": "AES256",
+      "KMSMasterKeyID": null,
+      "BucketKeyEnabled": true
+    },
+    "versioning": {
+      "Status": null,
+      "MFADelete": null
+    },
+    "replication": {
+      "Rules": []
+    },
+    "aws_backup": {},
+    "access_logging": {},
+    "lifecycle": {
+      "Rules": []
+    }
+  },
+  {
+    "bucket": "tenant-crestprod-prod-cnpg-backup-bucket-calf",
+    "region": "ap-south-1",
+    "public_access_block": {
+      "BlockPublicAcls": true,
+      "IgnorePublicAcls": true,
+      "BlockPublicPolicy": true,
+      "RestrictPublicBuckets": true
+    },
+    "bucket_policy_analysis": {
+      "Statement": [
+        {
+          "Effect": "Deny",
+          "Principal": "*",
+          "Action": "s3:*",
+          "Condition": {
+            "Bool": {
+              "aws:SecureTransport": "false"
+            }
+          }
+        }
+      ]
+    },
+    "ownership_controls": {
+      "ObjectOwnership": "BucketOwnerEnforced"
+    },
+    "access_points": {
+      "AccessPointList": []
+    },
+    "bucket_acl": {
+      "Owner": {
+        "ID": "5bd01024aacfe664f2029e49f52ed2e0a0b05db61a7c1ebcd2871fd617d52f4e"
+      },
+      "Grants": [
+        {
+          "Grantee": {
+            "Type": "CanonicalUser",
+            "ID": "5bd01024aacfe664f2029e49f52ed2e0a0b05db61a7c1ebcd2871fd617d52f4e"
+          },
+          "Permission": "FULL_CONTROL"
+        }
+      ]
+    },
+    "encryption": {
+      "SSEAlgorithm": "AES256",
+      "KMSMasterKeyID": null,
+      "BucketKeyEnabled": false
+    },
+    "versioning": {
+      "Status": null,
+      "MFADelete": null
+    },
+    "replication": {
+      "Rules": []
+    },
+    "aws_backup": {},
+    "access_logging": {},
+    "lifecycle": {
+      "Rules": []
+    }
+  },
+  {
+    "bucket": "tenant-crestprod-prod-flink-state-bucket-calf",
+    "region": "ap-south-1",
+    "public_access_block": {
+      "BlockPublicAcls": true,
+      "IgnorePublicAcls": true,
+      "BlockPublicPolicy": true,
+      "RestrictPublicBuckets": true
+    },
+    "bucket_policy_analysis": {
+      "Statement": [
+        {
+          "Effect": "Deny",
+          "Principal": "*",
+          "Action": "s3:*",
+          "Condition": {
+            "Bool": {
+              "aws:SecureTransport": "false"
+            }
+          }
+        }
+      ]
+    },
+    "ownership_controls": {
+      "ObjectOwnership": "BucketOwnerEnforced"
+    },
+    "access_points": {
+      "AccessPointList": []
+    },
+    "bucket_acl": {
+      "Owner": {
+        "ID": "5bd01024aacfe664f2029e49f52ed2e0a0b05db61a7c1ebcd2871fd617d52f4e"
+      },
+      "Grants": [
+        {
+          "Grantee": {
+            "Type": "CanonicalUser",
+            "ID": "5bd01024aacfe664f2029e49f52ed2e0a0b05db61a7c1ebcd2871fd617d52f4e"
+          },
+          "Permission": "FULL_CONTROL"
+        }
+      ]
+    },
+    "encryption": {
+      "SSEAlgorithm": "AES256",
+      "KMSMasterKeyID": null,
+      "BucketKeyEnabled": false
+    },
+    "versioning": {
+      "Status": null,
+      "MFADelete": null
+    },
+    "replication": {
+      "Rules": []
+    },
+    "aws_backup": {},
+    "access_logging": {},
+    "lifecycle": {
+      "Rules": []
+    }
+  },
+  {
+    "bucket": "tenant-crestprod-prod-model-service-bucket-calf",
+    "region": "ap-south-1",
+    "public_access_block": {
+      "BlockPublicAcls": true,
+      "IgnorePublicAcls": true,
+      "BlockPublicPolicy": true,
+      "RestrictPublicBuckets": true
+    },
+    "bucket_policy_analysis": {
+      "Statement": [
+        {
+          "Effect": "Deny",
+          "Principal": "*",
+          "Action": "s3:*",
+          "Condition": {
+            "Bool": {
+              "aws:SecureTransport": "false"
+            }
+          }
+        }
+      ]
+    },
+    "ownership_controls": {
+      "ObjectOwnership": "BucketOwnerEnforced"
+    },
+    "access_points": {
+      "AccessPointList": []
+    },
+    "bucket_acl": {
+      "Owner": {
+        "ID": "5bd01024aacfe664f2029e49f52ed2e0a0b05db61a7c1ebcd2871fd617d52f4e"
+      },
+      "Grants": [
+        {
+          "Grantee": {
+            "Type": "CanonicalUser",
+            "ID": "5bd01024aacfe664f2029e49f52ed2e0a0b05db61a7c1ebcd2871fd617d52f4e"
+          },
+          "Permission": "FULL_CONTROL"
+        }
+      ]
+    },
+    "encryption": {
+      "SSEAlgorithm": "AES256",
+      "KMSMasterKeyID": null,
+      "BucketKeyEnabled": false
+    },
+    "versioning": {
+      "Status": null,
+      "MFADelete": null
+    },
+    "replication": {
+      "Rules": []
+    },
+    "aws_backup": {},
+    "access_logging": {},
+    "lifecycle": {
+      "Rules": []
+    }
+  },
+  {
+    "bucket": "tenant-crestprod-prod-query-service-bucket-calf",
+    "region": "ap-south-1",
+    "public_access_block": {
+      "BlockPublicAcls": true,
+      "IgnorePublicAcls": true,
+      "BlockPublicPolicy": true,
+      "RestrictPublicBuckets": true
+    },
+    "bucket_policy_analysis": {
+      "Statement": [
+        {
+          "Effect": "Deny",
+          "Principal": "*",
+          "Action": "s3:*",
+          "Condition": {
+            "Bool": {
+              "aws:SecureTransport": "false"
+            }
+          }
+        }
+      ]
+    },
+    "ownership_controls": {
+      "ObjectOwnership": "BucketOwnerEnforced"
+    },
+    "access_points": {
+      "AccessPointList": []
+    },
+    "bucket_acl": {
+      "Owner": {
+        "ID": "5bd01024aacfe664f2029e49f52ed2e0a0b05db61a7c1ebcd2871fd617d52f4e"
+      },
+      "Grants": [
+        {
+          "Grantee": {
+            "Type": "CanonicalUser",
+            "ID": "5bd01024aacfe664f2029e49f52ed2e0a0b05db61a7c1ebcd2871fd617d52f4e"
+          },
+          "Permission": "FULL_CONTROL"
+        }
+      ]
+    },
+    "encryption": {
+      "SSEAlgorithm": "AES256",
+      "KMSMasterKeyID": null,
+      "BucketKeyEnabled": false
+    },
+    "versioning": {
+      "Status": null,
+      "MFADelete": null
+    },
+    "replication": {
+      "Rules": []
+    },
+    "aws_backup": {},
+    "access_logging": {},
+    "lifecycle": {
+      "Rules": []
+    }
+  },
+  {
+    "bucket": "tenant-crestprod-prod-quickwit-bucket-calf",
+    "region": "ap-south-1",
+    "public_access_block": {
+      "BlockPublicAcls": true,
+      "IgnorePublicAcls": true,
+      "BlockPublicPolicy": true,
+      "RestrictPublicBuckets": true
+    },
+    "bucket_policy_analysis": {
+      "Statement": [
+        {
+          "Effect": "Deny",
+          "Principal": "*",
+          "Action": "s3:*",
+          "Condition": {
+            "Bool": {
+              "aws:SecureTransport": "false"
+            }
+          }
+        }
+      ]
+    },
+    "ownership_controls": {
+      "ObjectOwnership": "BucketOwnerEnforced"
+    },
+    "access_points": {
+      "AccessPointList": []
+    },
+    "bucket_acl": {
+      "Owner": {
+        "ID": "5bd01024aacfe664f2029e49f52ed2e0a0b05db61a7c1ebcd2871fd617d52f4e"
+      },
+      "Grants": [
+        {
+          "Grantee": {
+            "Type": "CanonicalUser",
+            "ID": "5bd01024aacfe664f2029e49f52ed2e0a0b05db61a7c1ebcd2871fd617d52f4e"
+          },
+          "Permission": "FULL_CONTROL"
+        }
+      ]
+    },
+    "encryption": {
+      "SSEAlgorithm": "AES256",
+      "KMSMasterKeyID": null,
+      "BucketKeyEnabled": false
+    },
+    "versioning": {
+      "Status": null,
+      "MFADelete": null
+    },
+    "replication": {
+      "Rules": []
+    },
+    "aws_backup": {},
+    "access_logging": {},
+    "lifecycle": {
+      "Rules": []
+    }
+  },
+  {
+    "bucket": "tenant-crestprod-prod-stream-analyzer-bucket-calf",
+    "region": "ap-south-1",
+    "public_access_block": {
+      "BlockPublicAcls": true,
+      "IgnorePublicAcls": true,
+      "BlockPublicPolicy": true,
+      "RestrictPublicBuckets": true
+    },
+    "bucket_policy_analysis": {
+      "Statement": [
+        {
+          "Effect": "Deny",
+          "Principal": "*",
+          "Action": "s3:*",
+          "Condition": {
+            "Bool": {
+              "aws:SecureTransport": "false"
+            }
+          }
+        }
+      ]
+    },
+    "ownership_controls": {
+      "ObjectOwnership": "BucketOwnerEnforced"
+    },
+    "access_points": {
+      "AccessPointList": []
+    },
+    "bucket_acl": {
+      "Owner": {
+        "ID": "5bd01024aacfe664f2029e49f52ed2e0a0b05db61a7c1ebcd2871fd617d52f4e"
+      },
+      "Grants": [
+        {
+          "Grantee": {
+            "Type": "CanonicalUser",
+            "ID": "5bd01024aacfe664f2029e49f52ed2e0a0b05db61a7c1ebcd2871fd617d52f4e"
+          },
+          "Permission": "FULL_CONTROL"
+        }
+      ]
+    },
+    "encryption": {
+      "SSEAlgorithm": "AES256",
+      "KMSMasterKeyID": null,
+      "BucketKeyEnabled": false
+    },
+    "versioning": {
+      "Status": null,
+      "MFADelete": null
+    },
+    "replication": {
+      "Rules": []
+    },
+    "aws_backup": {},
+    "access_logging": {},
+    "lifecycle": {
+      "Rules": []
+    }
+  },
+  {
+    "bucket": "tenant-crestprod-prod-universal-calf",
+    "region": "ap-south-1",
+    "public_access_block": {
+      "BlockPublicAcls": true,
+      "IgnorePublicAcls": true,
+      "BlockPublicPolicy": true,
+      "RestrictPublicBuckets": true
+    },
+    "bucket_policy_analysis": {
+      "Statement": [
+        {
+          "Effect": "Deny",
+          "Principal": "*",
+          "Action": "s3:*",
+          "Condition": {
+            "Bool": {
+              "aws:SecureTransport": "false"
+            }
+          }
+        }
+      ]
+    },
+    "ownership_controls": {
+      "ObjectOwnership": "BucketOwnerEnforced"
+    },
+    "access_points": {
+      "AccessPointList": []
+    },
+    "bucket_acl": {
+      "Owner": {
+        "ID": "5bd01024aacfe664f2029e49f52ed2e0a0b05db61a7c1ebcd2871fd617d52f4e"
+      },
+      "Grants": [
+        {
+          "Grantee": {
+            "Type": "CanonicalUser",
+            "ID": "5bd01024aacfe664f2029e49f52ed2e0a0b05db61a7c1ebcd2871fd617d52f4e"
+          },
+          "Permission": "FULL_CONTROL"
+        }
+      ]
+    },
+    "encryption": {
+      "SSEAlgorithm": "AES256",
+      "KMSMasterKeyID": null,
+      "BucketKeyEnabled": false
+    },
+    "versioning": {
+      "Status": null,
+      "MFADelete": null
+    },
+    "replication": {
+      "Rules": []
+    },
+    "aws_backup": {},
+    "access_logging": {},
+    "lifecycle": {
+      "Rules": [
+        {
+          "ID": "execution-logs-retention",
+          "Status": "Enabled",
+          "Expiration": {
+            "Days": 30
+          }
+        }
+      ]
+    }
+  },
+  {
+    "bucket": "tenant-crestprod-prod-vpc-flow-log-bucket-calf",
+    "region": "ap-south-1",
+    "public_access_block": {
+      "BlockPublicAcls": true,
+      "IgnorePublicAcls": true,
+      "BlockPublicPolicy": true,
+      "RestrictPublicBuckets": true
+    },
+    "bucket_policy_analysis": {
+      "Statement": [
+        {
+          "Effect": "Deny",
+          "Principal": "*",
+          "Action": "s3:*",
+          "Condition": {
+            "Bool": {
+              "aws:SecureTransport": "false"
+            }
+          }
+        },
+        {
+          "Effect": "Allow",
+          "Principal": {
+            "Service": "delivery.logs.amazonaws.com"
+          },
+          "Action": "s3:PutObject",
+          "Condition": {
+            "StringEquals": {
+              "s3:x-amz-acl": "bucket-owner-full-control",
+              "aws:SourceAccount": "666524608882"
+            },
+            "ArnLike": {
+              "aws:SourceArn": "arn:aws:logs:ap-south-1:666524608882:*"
+            }
+          }
+        },
+        {
+          "Effect": "Allow",
+          "Principal": {
+            "Service": "delivery.logs.amazonaws.com"
+          },
+          "Action": "s3:GetBucketAcl",
+          "Condition": {
+            "StringEquals": {
+              "aws:SourceAccount": "666524608882"
+            },
+            "ArnLike": {
+              "aws:SourceArn": "arn:aws:logs:ap-south-1:666524608882:*"
+            }
+          }
+        }
+      ]
+    },
+    "ownership_controls": {
+      "ObjectOwnership": "BucketOwnerEnforced"
+    },
+    "access_points": {
+      "AccessPointList": []
+    },
+    "bucket_acl": {
+      "Owner": {
+        "ID": "5bd01024aacfe664f2029e49f52ed2e0a0b05db61a7c1ebcd2871fd617d52f4e"
+      },
+      "Grants": [
+        {
+          "Grantee": {
+            "Type": "CanonicalUser",
+            "ID": "5bd01024aacfe664f2029e49f52ed2e0a0b05db61a7c1ebcd2871fd617d52f4e"
+          },
+          "Permission": "FULL_CONTROL"
+        }
+      ]
+    },
+    "encryption": {
+      "SSEAlgorithm": "AES256",
+      "KMSMasterKeyID": null,
+      "BucketKeyEnabled": false
+    },
+    "versioning": {
+      "Status": null,
+      "MFADelete": null
+    },
+    "replication": {
+      "Rules": []
+    },
+    "aws_backup": {},
+    "access_logging": {},
+    "lifecycle": {
+      "Rules": []
+    }
+  },
+  {
+    "bucket": "tf-state-tenant-prod-crestprod-946291558097699780",
+    "region": "ap-south-1",
+    "public_access_block": {
+      "BlockPublicAcls": true,
+      "IgnorePublicAcls": true,
+      "BlockPublicPolicy": true,
+      "RestrictPublicBuckets": true
+    },
+    "bucket_policy_analysis": {
+      "Statement": []
+    },
+    "ownership_controls": {
+      "ObjectOwnership": "BucketOwnerEnforced"
+    },
+    "access_points": {
+      "AccessPointList": []
+    },
+    "bucket_acl": {
+      "Owner": {
+        "ID": "5bd01024aacfe664f2029e49f52ed2e0a0b05db61a7c1ebcd2871fd617d52f4e"
+      },
+      "Grants": [
+        {
+          "Grantee": {
+            "Type": "CanonicalUser",
+            "ID": "5bd01024aacfe664f2029e49f52ed2e0a0b05db61a7c1ebcd2871fd617d52f4e"
+          },
+          "Permission": "FULL_CONTROL"
+        }
+      ]
+    },
+    "encryption": {
+      "SSEAlgorithm": "AES256",
+      "KMSMasterKeyID": null,
+      "BucketKeyEnabled": false
+    },
+    "versioning": {
+      "Status": null,
+      "MFADelete": null
+    },
+    "replication": {
+      "Rules": []
+    },
+    "aws_backup": {},
+    "access_logging": {},
+    "lifecycle": {
+      "Rules": []
+    }
+  }
+]
