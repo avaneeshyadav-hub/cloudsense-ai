@@ -1,0 +1,18 @@
+{
+  "responses": {
+    "default": "I can help you analyze your cloud resources! Try asking about your EC2 instances, S3 buckets, billing summary, or resource utilization.",
+    "greeting": "Hello! I'm CloudSense AI, your intelligent cloud assistant. I can help you with:\n\n• **Resource Analysis** — Check EC2, S3, RDS, Lambda usage\n• **Billing Insights** — Track costs across services\n• **Optimization** — Find underutilized resources\n\nWhat would you like to know?",
+    "billing": "Here's your billing summary for the current month:\n\n| Service | Cost | Change |\n|---------|------|--------|\n| EC2 | $1,247.50 | +12% |\n| S3 | $342.80 | -3% |\n| RDS | $890.20 | +8% |\n| Lambda | $56.40 | +25% |\n| **Total** | **$2,536.90** | **+10%** |\n\nYour total spend is up 10% from last month. The biggest increase is in Lambda usage (+25%). Would you like me to investigate further?",
+    "ec2": "You currently have **14 EC2 instances** running across 3 regions:\n\n**US East (N. Virginia)** — 8 instances\n• 3x t3.medium (Web Servers) — Avg CPU: 45%\n• 2x m5.large (App Servers) — Avg CPU: 72%\n• 2x r5.xlarge (Cache) — Avg CPU: 38%\n• 1x c5.2xlarge (Batch Processing) — Avg CPU: 85%\n\n**EU West (Ireland)** — 4 instances\n• 2x t3.small — Avg CPU: 22%\n• 2x m5.large — Avg CPU: 61%\n\n**AP South (Mumbai)** — 2 instances\n• 2x t3.micro — Avg CPU: 15%\n\n⚠️ **Optimization Tip**: The 2 t3.small instances in EU West have low utilization (22%). Consider downsizing or consolidating.",
+    "s3": "Your S3 storage summary:\n\n📦 **Total Buckets**: 12\n📊 **Total Storage**: 2.4 TB\n💰 **Monthly Cost**: $342.80\n\n**Top 5 Buckets by Size:**\n1. `prod-data-lake` — 1.1 TB (Standard)\n2. `backup-archives` — 820 GB (Glacier)\n3. `media-assets` — 280 GB (Standard)\n4. `log-storage` — 150 GB (Standard-IA)\n5. `temp-uploads` — 50 GB (Standard)\n\n💡 **Recommendation**: Move `log-storage` to Glacier Deep Archive to save ~$12/month.",
+    "optimization": "Based on my analysis, here are your top optimization opportunities:\n\n🔴 **High Priority**\n1. **Rightsize EC2 instances** — 4 instances are underutilized (<30% CPU). Potential savings: ~$180/month\n2. **Reserved Instances** — 6 on-demand instances have been running 90+ days. Switching to RIs could save ~$320/month\n\n🟡 **Medium Priority**\n3. **S3 Lifecycle Policies** — Move infrequent data to cheaper tiers. Savings: ~$45/month\n4. **Unused EBS Volumes** — 3 unattached volumes (150 GB). Savings: ~$15/month\n\n🟢 **Low Priority**\n5. **Lambda Memory** — 2 functions are over-provisioned. Savings: ~$8/month\n\n**Total Potential Monthly Savings: ~$568**\n\nWould you like me to create a detailed action plan for any of these?",
+    "unknown": "I'm not sure I understand that request. Here are some things you can ask me:\n\n• \"Show my billing summary\"\n• \"How are my EC2 instances doing?\"\n• \"Analyze my S3 usage\"\n• \"What optimization opportunities do I have?\"\n• \"Show my resource utilization\"\n\nFeel free to ask in natural language!"
+  },
+  "keywords": {
+    "billing": ["billing", "cost", "spend", "expense", "invoice", "charge", "price", "payment", "budget"],
+    "ec2": ["ec2", "instance", "server", "compute", "virtual machine", "vm"],
+    "s3": ["s3", "storage", "bucket", "object", "file storage"],
+    "optimization": ["optimize", "optimization", "save", "saving", "reduce", "cost reduction", "efficiency", "recommend", "suggestion", "underutilized", "unused"],
+    "greeting": ["hello", "hi", "hey", "start", "help", "what can you do"]
+  }
+}

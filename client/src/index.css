@@ -1,0 +1,221 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-primary: #232f3e;
+    --color-primary-light: #37475a;
+    --color-accent: #ff9900;
+    --color-accent-hover: #ec7211;
+    --color-success: #22c55e;
+    --color-danger: #ef4444;
+    --color-sidebar: #1a2332;
+    --color-sidebar-hover: #253345;
+
+    --bg-page: #f9fafb;
+    --bg-card: #ffffff;
+    --bg-input: #ffffff;
+    --bg-hover: #f3f4f6;
+    --bg-chat-assistant: #f3f4f6;
+
+    --text-primary: #111827;
+    --text-secondary: #6b7280;
+    --text-muted: #9ca3af;
+    --text-inverse: #ffffff;
+
+    --border-default: #e5e7eb;
+    --border-light: #f3f4f6;
+
+    --shadow-card: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+    --scrollbar-thumb: #cbd5e1;
+  }
+
+  .dark {
+    --color-primary: #1e293b;
+    --color-primary-light: #334155;
+    --color-sidebar: #0c1220;
+    --color-sidebar-hover: #162032;
+
+    --bg-page: #0f172a;
+    --bg-card: #1e293b;
+    --bg-input: #1e293b;
+    --bg-hover: #334155;
+    --bg-chat-assistant: #253345;
+
+    --text-primary: #e2e8f0;
+    --text-secondary: #94a3b8;
+    --text-muted: #64748b;
+    --text-inverse: #ffffff;
+
+    --border-default: #334155;
+    --border-light: #1e293b;
+
+    --shadow-card: 0 1px 3px 0 rgb(0 0 0 / 0.3), 0 1px 2px -1px rgb(0 0 0 / 0.3);
+    --scrollbar-thumb: #475569;
+  }
+
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--scrollbar-thumb) transparent;
+  }
+
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: var(--bg-page);
+    color: var(--text-primary);
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-[var(--color-accent)] hover:bg-[var(--color-accent-hover)] text-white font-semibold
+           py-2.5 px-6 rounded-xl transition-all duration-200 disabled:opacity-50 disabled:cursor-not-allowed
+           focus:outline-none focus:ring-2 focus:ring-[var(--color-accent)] focus:ring-offset-2;
+  }
+
+  .btn-secondary {
+    @apply font-medium py-2.5 px-6 rounded-xl transition-all duration-200
+           focus:outline-none focus:ring-2 focus:ring-offset-2;
+    background-color: var(--bg-hover);
+    color: var(--text-primary);
+  }
+
+  .btn-secondary:hover {
+    opacity: 0.85;
+  }
+
+  .card {
+    @apply rounded-2xl p-6;
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-light);
+    box-shadow: var(--shadow-card);
+  }
+
+  .input-field {
+    @apply w-full px-4 py-2.5 rounded-xl transition-all duration-200 text-sm;
+    background-color: var(--bg-input);
+    border: 1px solid var(--border-default);
+    color: var(--text-primary);
+  }
+
+  .input-field::placeholder {
+    color: var(--text-muted);
+  }
+
+  .input-field:focus {
+    @apply outline-none ring-2 ring-[var(--color-accent)] border-transparent;
+  }
+
+  .input-error {
+    @apply border-red-400 focus:ring-red-400;
+  }
+
+  .label {
+    @apply block text-sm font-medium mb-1.5;
+    color: var(--text-secondary);
+  }
+
+  .error-text {
+    @apply text-xs text-red-500 mt-1;
+  }
+
+  .sidebar-link {
+    @apply flex items-center gap-3 px-4 py-3 rounded-xl
+           hover:bg-[var(--color-sidebar-hover)] hover:text-white
+           transition-all duration-200 text-sm font-medium;
+    color: #94a3b8;
+  }
+
+  .sidebar-link-active {
+    @apply bg-[var(--color-accent)]/10 text-[var(--color-accent)] hover:bg-[var(--color-accent)]/15
+           hover:text-[var(--color-accent)];
+  }
+
+  /* ── HTML content rendered from LLM responses ─────────────────────────── */
+  .chat-html-content {
+    line-height: 1.6;
+  }
+
+  .chat-html-content h2 {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--color-accent);
+    margin: 1rem 0 0.4rem;
+  }
+
+  .chat-html-content h3 {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin: 0.75rem 0 0.3rem;
+  }
+
+  .chat-html-content p {
+    margin: 0.4rem 0;
+  }
+
+  .chat-html-content ul {
+    list-style: disc;
+    padding-left: 1.25rem;
+    margin: 0.4rem 0;
+  }
+
+  .chat-html-content ol {
+    list-style: decimal;
+    padding-left: 1.25rem;
+    margin: 0.4rem 0;
+  }
+
+  .chat-html-content li {
+    margin: 0.2rem 0;
+  }
+
+  .chat-html-content hr {
+    border: none;
+    border-top: 1px solid var(--border-default);
+    margin: 0.75rem 0;
+  }
+
+  .chat-html-content strong {
+    font-weight: 700;
+  }
+
+  .chat-html-content code {
+    font-family: 'ui-monospace', 'SFMono-Regular', 'Menlo', monospace;
+    font-size: 0.8em;
+    background-color: var(--bg-hover);
+    color: var(--color-accent);
+    padding: 0.1em 0.35em;
+    border-radius: 0.25rem;
+  }
+
+  .chat-html-content table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.8rem;
+    margin: 0.6rem 0;
+  }
+
+  .chat-html-content thead {
+    background-color: var(--bg-hover);
+  }
+
+  .chat-html-content th {
+    text-align: left;
+    font-weight: 600;
+    padding: 0.45rem 0.65rem;
+    border: 1px solid var(--border-default);
+    color: var(--text-secondary);
+    white-space: nowrap;
+  }
+
+  .chat-html-content td {
+    padding: 0.4rem 0.65rem;
+    border: 1px solid var(--border-default);
+    color: var(--text-primary);
+    vertical-align: top;
+  }
+
+  .chat-html-content tr:nth-child(even) td {
+    background-color: var(--bg-hover);
+  }
+}

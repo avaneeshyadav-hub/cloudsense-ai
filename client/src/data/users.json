@@ -1,0 +1,22 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Alex Johnson",
+      "email": "admin@cloudsense.ai",
+      "password": "password123",
+      "role": "Admin",
+      "avatar": null,
+      "createdAt": "2025-01-15T08:00:00Z"
+    },
+    {
+      "id": "2",
+      "name": "Demo User",
+      "email": "demo@cloudsense.ai",
+      "password": "demo1234",
+      "role": "Viewer",
+      "avatar": null,
+      "createdAt": "2025-03-20T10:30:00Z"
+    }
+  ]
+}
